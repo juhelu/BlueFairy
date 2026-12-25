@@ -38,11 +38,11 @@ Projeto desenvolvido no **penúltimo semestre** do curso, a partir de **Janeiro 
 
 | Etapas |
 |---|---|
-| Brainstorm e conceito | Idealização da Marca, Cardápio e Experiência |  
-| Protótipo | Páginas Desenhadas no **Canva** |  
-| Desenvolvimento | Protótipo ao Código em **HTML, CSS e JavaScript Puros** |  
-| Publicação | **GitHub Pages**, Técnica Descoberta no Projeto (*MortuaFlora*) |  
-| Documentação | Escrita pela Equipe |  
+| Brainstorm e conceito | Idealização da Marca, Cardápio e Experiência   
+| Protótipo | Páginas Desenhadas no **Canva**   
+| Desenvolvimento | Protótipo ao Código em **HTML, CSS e JavaScript Puros**   
+| Publicação | **GitHub Pages**, Técnica Descoberta no Projeto (*MortuaFlora*)   
+| Documentação | Escrita pela Equipe   
 
 Idealização e Desenvolvimento do Site por [@juhelu](https://github.com/juhelu).
 
@@ -73,12 +73,12 @@ flowchart LR
 
 | Página | O que mostra |
 |---|---|
-| **Início** | Menu Principal com Efeito de Brilhos em Movimento |  
-| **Cardápio** | Salgados, Doces, Sopas, Bebidas, Chás e Cafés |  
-| **Nosso Cantinho** | Ambiente Idealizado |  
-| **Sobre Nós** | Equipe e Convite |  
-| **Delivery · Ajuda & FAQ** | Página de Atendimento Personalizada com a Marca, Botões Abrem o WhatsApp. |  
-| **404** | Página de Erro Própria |  
+| **Início** | Menu Principal com Efeito de Brilhos em Movimento   
+| **Cardápio** | Salgados, Doces, Sopas, Bebidas, Chás e Cafés   
+| **Nosso Cantinho** | Ambiente Idealizado   
+| **Sobre Nós** | Equipe e Convite   
+| **Delivery · Ajuda & FAQ** | Página de Atendimento Personalizada com a Marca, Botões Abrem o WhatsApp.   
+| **404** | Página de Erro Própria   
 
 Imagens são Referências Reais do Pinterest, Editadas em Cor e Tonalidade para Combinar com a Proposta Visual da Marca.
 
@@ -102,13 +102,13 @@ Site Público Mostra seu Conteúdo a Qualquer Visitante, Combinando **Barreiras 
 
 | Camada | Medida |
 |---|---|
-| **Jurídica** | Licença Proprietária ([`LICENSE`](LICENSE)), Avisos de Copyright em todas as Páginas e Proibição Expressa de Uso em Treinamento de IA |  
-| **Robôs de IA** | `robots.txt` que Pede o Bloqueio de Crawlers de IA e a não Indexação das Imagens |  
-| **Imagens** | Entregues como Fundo CSS, Arrastar Bloqueado, Marca d'Água sobre a Página e Impressão em Branco |  
-| **Navegador** | Content-Security-Policy em Cada Página, Aceita Arquivos do Próprio Site e Fontes do Google |  
-| **Clonagem** | O site se Recusa a Abrir Dentro de *Iframes* |  
-| **Navegação** | URLs Limpas, sem `.html` Visível e Arquivos com **Nomes Abreviados de 3 Letras** |  
-| **Dissuasão** | Bloqueio de Botão Direito e de Atalhos Comuns de Código-Fonte, Salvar e Imprimir |  
+| **Jurídica** | Licença Proprietária ([`LICENSE`](LICENSE)), Avisos de Copyright em todas as Páginas e Proibição Expressa de Uso em Treinamento de IA   
+| **Robôs de IA** | `robots.txt` que Pede o Bloqueio de Crawlers de IA e a não Indexação das Imagens   
+| **Imagens** | Entregues como Fundo CSS, Arrastar Bloqueado, Marca d'Água sobre a Página e Impressão em Branco   
+| **Navegador** | Content-Security-Policy em Cada Página, Aceita Arquivos do Próprio Site e Fontes do Google   
+| **Clonagem** | O site se Recusa a Abrir Dentro de *Iframes*    
+| **Navegação** | URLs Limpas, sem `.html` Visível e Arquivos com **Nomes Abreviados de 3 Letras**   
+| **Dissuasão** | Bloqueio de Botão Direito e de Atalhos Comuns de Código-Fonte, Salvar e Imprimir   
 
 ### Transparência Sobre os Limites
 
@@ -126,7 +126,7 @@ Tudo o que o navegador exibe pode, em última instância, ser capturado por quem
 
 <div align="center">
 
-## ✦ English summary
+## ✦ English Summary
 
 </div>
 
