@@ -19,7 +19,7 @@
 
 ---
 
-## ✦ A magia por trás do nome
+## ✦ Magia do Nome
 
 **Blue** (Azul) · **Fairy** (Fada) | Inglês.
 
